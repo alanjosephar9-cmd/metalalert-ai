@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+apscheduler
+prophet
+pandas
+requests
+python-dotenv
+pydantic
+transformers
+torch
+xgboost
+scikit-learn
+yfinance
